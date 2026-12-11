@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA MARKET</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
+header{padding:22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px;color:#e8b84a}
+nav{padding:18px;display:flex;gap:22px;overflow:auto}
+nav a{color:white;text-decoration:none;white-space:nowrap}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#292929,#080808)}
+.hero h1{font-size:45px;margin:0;color:#e8b84a}
+.hero p{color:#ccc;font-size:17px}
+.btn{display:inline-block;background:#e8b84a;color:#111;padding:14px 28px;border-radius:5px;text-decoration:none;font-weight:bold;margin-top:15px}
+section{padding:35px 20px}
+h2{color:#e8b84a}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.product{background:#202020;padding:12px;border-radius:10px}
+.product img{width:100%;height:150px;object-fit:cover;border-radius:7px}
+.product h3{font-size:16px}
+.price{color:#e8b84a;font-weight:bold}
+footer{text-align:center;padding:30px;background:#080808;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">NOVA MARKET</div>
+<div>🛒</div>
+</header>
+<nav>
+<a href="#">Accueil</a>
+<a href="#products">Produits</a>
+<a href="#about">À propos</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="hero">
+<h1>NOVA MARKET</h1>
+<p>Découvrez votre nouveau style.</p>
+<p>La qualité et le style au meilleur prix.</p>
+<a href="#products" class="btn">Découvrir la boutique</a>
+</div>
+<section id="products">
+<h2>Nos produits</h2>
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="T-shirt">
+<h3>T-shirt Premium</h3>
+<p class="price">199 DH</p>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Chaussures">
+<h3>Style Sport</h3>
+<p class="price">249 DH</p>
+</div>
+</div>
+</section>
+<section id="about">
+<h2>À propos de NOVA</h2>
+<p>Votre boutique en ligne au Maroc.</p>
+</section>
+<footer id="contact">
+<p>NOVA MARKET © 2026</p>
+<p>Bienvenue dans notre boutique.</p>
+</footer>
+</body>
+</html>
